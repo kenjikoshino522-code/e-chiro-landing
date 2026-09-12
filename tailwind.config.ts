@@ -35,6 +35,14 @@ const config: Config = {
           "0%": { backgroundPosition: "-200% 0" },
           "100%": { backgroundPosition: "200% 0" },
         },
+        glow: {
+          "0%, 100%": {
+            boxShadow: "0 0 0 1px rgba(30,0,220,0.3), 0 0 18px 2px rgba(30,0,220,0.25)",
+          },
+          "50%": {
+            boxShadow: "0 0 0 1px rgba(30,0,220,0.45), 0 0 34px 8px rgba(30,0,220,0.4)",
+          },
+        },
       },
       animation: {
         marquee: "marquee 32s linear infinite",
@@ -43,6 +51,7 @@ const config: Config = {
         drift: "drift 22s ease-in-out infinite",
         "drift-slow": "drift 30s ease-in-out infinite",
         shimmer: "shimmer 2.6s linear infinite",
+        glow: "glow 2.6s ease-in-out infinite",
       },
     },
   },

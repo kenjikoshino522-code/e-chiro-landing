@@ -23,7 +23,7 @@ const TIERS = [
     part: "究極",
     duration: "45 — 70分",
     description: "全身のケアに加え、腕・脚・頭部までじっくりと。",
-    badge: undefined as string | undefined,
+    highlight: false,
     bodyParts: [
       { en: "Cervical & Shoulder", ja: "首・肩" },
       { en: "Thoracic & Lumbar", ja: "背中・腰" },
@@ -43,7 +43,7 @@ const TIERS = [
     part: "全身",
     duration: "30 — 45分",
     description: "気になる場所だけでなく、全身の動きとバランスを確認。",
-    badge: "全身をバランスよく",
+    highlight: true,
     bodyParts: [
       { en: "Cervical & Shoulder", ja: "首・肩" },
       { en: "Thoracic & Lumbar", ja: "背中・腰" },
@@ -62,7 +62,7 @@ const TIERS = [
     part: "首・腕",
     duration: "15 — 30分",
     description: "PC作業やプレイで気になる首・肩・腕まわりのケアに。",
-    badge: undefined as string | undefined,
+    highlight: false,
     bodyParts: [
       { en: "Cervical & Shoulder", ja: "首・肩" },
       { en: "Arms", ja: "両腕" },
@@ -128,17 +128,25 @@ export default function ServiceMenu() {
 
         <div className="mt-14 grid gap-6 lg:grid-cols-3">
           {TIERS.map((item, i) => (
-            <FadeIn key={item.number} variant={CARD_VARIANTS[i]} delay={i * 120} className="h-full">
-              <SpotlightCard className="flex h-full flex-col overflow-hidden rounded-2xl border border-neutral-200 bg-white shadow-sm transition hover:-translate-y-1.5 hover:shadow-lg">
+            <FadeIn key={item.number} variant={CARD_VARIANTS[i]} delay={i * 120} className="relative h-full pt-7">
+              {item.highlight && (
+                <span className="absolute inset-x-0 top-0 z-20 flex items-center justify-center gap-2 font-heading text-xs font-bold tracking-widest text-brand-blue">
+                  <span aria-hidden="true" className="h-px w-4 bg-brand-blue" />
+                  最もバランスの良いメニュー
+                  <span aria-hidden="true" className="h-px w-4 bg-brand-blue" />
+                </span>
+              )}
+              <SpotlightCard
+                className={`flex h-full flex-col overflow-hidden rounded-2xl border bg-white shadow-sm transition hover:-translate-y-1.5 hover:shadow-lg ${
+                  item.highlight
+                    ? "border-brand-blue/50 motion-safe:animate-glow"
+                    : "border-neutral-200"
+                }`}
+              >
                 <span
                   aria-hidden="true"
                   className="absolute inset-x-0 top-0 z-10 h-[3px] origin-left scale-x-0 bg-brand-blue transition-transform duration-300 ease-out group-hover:scale-x-100"
                 />
-                {item.badge && (
-                  <span className="absolute right-3 top-3 z-10 rounded-full bg-brand-yellow px-3 py-1 text-xs font-bold text-brand-blue shadow-sm">
-                    {item.badge}
-                  </span>
-                )}
                 <div className="flex items-center justify-center bg-neutral-900">
                   <Image
                     src={item.src}
