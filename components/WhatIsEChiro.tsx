@@ -4,7 +4,7 @@ const FEATURES = ["出張型・完全予約制", "マンツーマン施術", "�
 
 export default function WhatIsEChiro() {
   return (
-    <section className="bg-white px-4 py-20 sm:px-6 sm:py-28">
+    <section id="echiro" className="bg-white px-4 py-20 sm:px-6 sm:py-28">
       <div className="mx-auto max-w-3xl text-center">
         <FadeIn variant="scale">
           <p className="flex items-center justify-center gap-2 font-heading text-sm font-bold tracking-widest text-brand-blue">
@@ -21,10 +21,9 @@ export default function WhatIsEChiro() {
         <FadeIn variant="fade" delay={150}>
           <div className="mt-8 space-y-5 text-left text-base leading-relaxed text-neutral-700">
             <p>
-              e-CHIROは、ゲーマー・eスポーツ選手・長時間のPC作業をする方のための出張型カイロプラクティックです。
-              プレイや作業で凝り固まった首・肩・腰・腕まわりを、あなたのいる場所までお伺いしてケアします。
-              「なんとなく身体が重い」「座りっぱなしで姿勢が気になる」——そんな悩みに、コンディショニングという形でアプローチします。
-              個人はもちろん、チーム・企業単位でもご利用いただけます。
+              e-CHIROは、ゲーマー・eスポーツ選手・長時間PCを使う方のための出張型カイロプラクティックです。
+              首・肩・腰・腕の気になる負担を、提携スペースやご自宅でケア。
+              身体の動きやバランスを確認し、日常で取り入れられるセルフケアまでご案内します。
             </p>
           </div>
 

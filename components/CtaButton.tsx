@@ -2,18 +2,20 @@
 
 import { useEffect, useRef, useState } from "react";
 
-type Variant = "blue" | "yellow" | "outline";
+type Variant = "blue" | "yellow" | "outline" | "white-outline";
 
 const VARIANT_CLASSES: Record<Variant, string> = {
   blue: "bg-brand-blue text-white hover:shadow-[0_0_24px_rgba(30,0,220,0.45)]",
   yellow: "bg-brand-yellow text-brand-blue hover:shadow-[0_0_24px_rgba(255,230,0,0.55)]",
   outline: "border border-neutral-300 text-neutral-900 hover:shadow-[0_0_16px_rgba(0,0,0,0.1)]",
+  "white-outline": "border border-white/50 text-white hover:bg-white/10 hover:shadow-[0_0_16px_rgba(255,255,255,0.25)]",
 };
 
 const RIPPLE_COLOR: Record<Variant, string> = {
   blue: "bg-white/40",
   yellow: "bg-brand-blue/20",
   outline: "bg-neutral-900/10",
+  "white-outline": "bg-white/30",
 };
 
 type Ripple = { id: number; x: number; y: number; size: number };

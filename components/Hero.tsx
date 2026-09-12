@@ -180,7 +180,25 @@ export default function Hero() {
           </div>
 
           <div
-            className={`mt-9 flex justify-center transition-all duration-[900ms] ease-premium lg:justify-start ${
+            className={`mt-6 transition-all duration-[900ms] ease-premium ${
+              visible ? "translate-y-0 opacity-100" : "translate-y-3 opacity-0"
+            }`}
+            style={{ transitionDelay: "820ms" }}
+          >
+            <p className="text-base font-bold leading-relaxed text-white sm:text-lg">
+              ゲーマー・PCワーカーのための
+              <br />
+              出張型カイロプラクティック。
+            </p>
+            <p className="mt-3 text-sm leading-relaxed text-white/70 sm:text-base">
+              元プロゲーマー・米国D.C.のDr.KENが、
+              <br />
+              首・肩・腰から全身のコンディショニングをサポート。
+            </p>
+          </div>
+
+          <div
+            className={`mt-9 flex flex-col justify-center gap-3 transition-all duration-[900ms] ease-premium sm:flex-row lg:justify-start ${
               visible ? "translate-y-0 opacity-100" : "translate-y-3 opacity-0"
             }`}
             style={{ transitionDelay: "1100ms" }}
@@ -192,6 +210,14 @@ export default function Hero() {
               className="w-full max-w-sm rounded-full px-8 py-4 text-center text-base font-extrabold shadow-lg sm:text-lg"
             >
               LINEで予約・相談する
+            </CtaButton>
+            <CtaButton
+              href="/#menu"
+              variant="white-outline"
+              external={false}
+              className="w-full max-w-sm rounded-full px-8 py-4 text-center text-base font-bold sm:text-lg"
+            >
+              メニュー・料金を見る ↓
             </CtaButton>
           </div>
         </div>

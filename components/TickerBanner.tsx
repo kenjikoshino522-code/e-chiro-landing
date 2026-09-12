@@ -1,4 +1,4 @@
-const ITEMS = ["米国D.C.資格保持", "元プロゲーマー", "完全予約制", "東京近郊出張対応"];
+const ITEMS = ["米国D.C. × 元プロゲーマー", "都内近郊・完全予約制"];
 
 export default function TickerBanner() {
   const track = [...ITEMS, ...ITEMS];

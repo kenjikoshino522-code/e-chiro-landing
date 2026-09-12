@@ -22,7 +22,8 @@ const TIERS = [
     nameJa: "アルティメット・ボディケア",
     part: "究極",
     duration: "45 — 70分",
-    description: "パフォーマンス最大化を狙う根本改善の最上位プラン。",
+    description: "全身のケアに加え、腕・脚・頭部までじっくりと。",
+    badge: undefined as string | undefined,
     bodyParts: [
       { en: "Cervical & Shoulder", ja: "首・肩" },
       { en: "Thoracic & Lumbar", ja: "背中・腰" },
@@ -41,7 +42,8 @@ const TIERS = [
     nameJa: "トータル・ボディケア",
     part: "全身",
     duration: "30 — 45分",
-    description: "全身の歪みを総合的に調整する標準プラン。",
+    description: "気になる場所だけでなく、全身の動きとバランスを確認。",
+    badge: "全身をバランスよく",
     bodyParts: [
       { en: "Cervical & Shoulder", ja: "首・肩" },
       { en: "Thoracic & Lumbar", ja: "背中・腰" },
@@ -59,7 +61,8 @@ const TIERS = [
     nameJa: "ネック&アームケア",
     part: "首・腕",
     duration: "15 — 30分",
-    description: "首・肩・腕の痛みや凝りに集中したケア。",
+    description: "PC作業やプレイで気になる首・肩・腕まわりのケアに。",
+    badge: undefined as string | undefined,
     bodyParts: [
       { en: "Cervical & Shoulder", ja: "首・肩" },
       { en: "Arms", ja: "両腕" },
@@ -131,6 +134,11 @@ export default function ServiceMenu() {
                   aria-hidden="true"
                   className="absolute inset-x-0 top-0 z-10 h-[3px] origin-left scale-x-0 bg-brand-blue transition-transform duration-300 ease-out group-hover:scale-x-100"
                 />
+                {item.badge && (
+                  <span className="absolute right-3 top-3 z-10 rounded-full bg-brand-yellow px-3 py-1 text-xs font-bold text-brand-blue shadow-sm">
+                    {item.badge}
+                  </span>
+                )}
                 <div className="flex items-center justify-center bg-neutral-900">
                   <Image
                     src={item.src}
@@ -185,7 +193,15 @@ export default function ServiceMenu() {
         </div>
 
         <FadeIn variant="fade" delay={150}>
-          <div className="mx-auto mt-10 max-w-2xl rounded-2xl border border-neutral-200 bg-neutral-50 p-6 text-center">
+          <p className="mx-auto mt-8 max-w-2xl text-center text-xs leading-relaxed text-neutral-500">
+            ご自宅への出張は別途出張料がかかります。ご希望の場所と、お支払い総額を予約前にお問い合わせください。
+            <br />
+            クレジットカード・交通系電子マネー・PayPayなどに対応。現金でもお支払いいただけます。
+          </p>
+        </FadeIn>
+
+        <FadeIn variant="fade" delay={200}>
+          <div className="mx-auto mt-8 max-w-2xl rounded-2xl border border-neutral-200 bg-neutral-50 p-6 text-center">
             <p className="text-sm leading-relaxed text-neutral-700">
               「どのメニューが合うか分からない」という方も、まずはLINEで気軽にご相談ください。
             </p>

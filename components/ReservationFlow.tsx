@@ -23,8 +23,8 @@ const PIN_ICON = (
 const STEPS: Step[] = [
   {
     number: "01",
-    title: "X DMまたは公式LINEで送るだけ",
-    body: "希望日時・希望場所・お名前の3つを送るだけ。予約は超シンプルです。",
+    title: "希望の日時・場所を送る",
+    body: "お名前・希望日時・希望場所を公式LINEへ。メニューが決まっていなくてもご相談いただけます。",
     icon: (
       <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" strokeWidth="1.8">
         <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" strokeLinecap="round" strokeLinejoin="round" />
@@ -45,8 +45,8 @@ const STEPS: Step[] = [
   },
   {
     number: "03",
-    title: "まずは月1回のメンテナンスから",
-    body: "整体のように毎週通う必要はありません。コンディションを維持するための定期メンテナンスとして、月1回から始めるのがおすすめです。",
+    title: "施術と、日常のセルフケア",
+    body: "身体の状態を確認し、施術と日常で取り入れられるケアをご案内します。次回のタイミングも、状態やご希望に合わせてご相談ください。",
     icon: (
       <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" strokeWidth="1.8">
         <rect x="3" y="4.5" width="18" height="16" rx="2" strokeLinecap="round" strokeLinejoin="round" />
@@ -59,7 +59,7 @@ const STEPS: Step[] = [
 
 export default function ReservationFlow() {
   return (
-    <section className="bg-neutral-50 px-4 py-20 sm:px-6 sm:py-28">
+    <section id="booking" className="bg-neutral-50 px-4 py-20 sm:px-6 sm:py-28">
       <div className="mx-auto max-w-5xl">
         <FadeIn variant="scale" className="text-center">
           <p className="flex items-center justify-center gap-2 font-heading text-sm font-bold tracking-widest text-brand-blue">
@@ -68,7 +68,7 @@ export default function ReservationFlow() {
           </p>
           <FadeIn variant="mask" delay={100}>
             <h2 className="mt-2 font-heading text-3xl font-extrabold tracking-tight text-neutral-900 sm:text-4xl">
-              予約の流れ
+              場所と予約方法
             </h2>
           </FadeIn>
         </FadeIn>

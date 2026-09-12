@@ -7,11 +7,11 @@ import CtaButton from "@/components/CtaButton";
 import { LINE_URL } from "@/lib/constants";
 
 const NAV_ITEMS = [
-  { href: "/#chiro", label: "About" },
+  { href: "/#echiro", label: "e-CHIROとは" },
+  { href: "/#menu", label: "メニュー・料金" },
+  { href: "/#booking", label: "場所・予約方法" },
   { href: "/#about", label: "施術者" },
-  { href: "/#menu", label: "サービスメニュー" },
-  { href: "/#corporate", label: "法人プラン" },
-  { href: "/#voice", label: "お客様の声" },
+  { href: "/#corporate", label: "法人の方" },
   { href: "/manga", label: "マンガ" },
   { href: "/tshirts", label: "グッズ" },
 ];
