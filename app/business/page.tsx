@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
 };
 
-const BADGES = ["初回1回無料トライアル", "ベッド持参・会議室の一角でOK", "継続契約中の企業あり"];
+const BADGES = ["初回1回無料トライアル", "ベッド持参・会議室の一角でOK", "複数企業と継続契約中"];
 
 const CHECKLIST = [
   "夕方になると首や肩が重いという声がある",
