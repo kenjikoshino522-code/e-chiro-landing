@@ -33,6 +33,21 @@ const CHECKLIST = [
   "福利厚生で、社員に喜ばれる新しい施策を探している",
 ];
 
+const BENEFITS = [
+  {
+    title: "出社するきっかけに",
+    body: "「出社した日は施術が受けられる」ことを、オフィスに来る楽しみのひとつとして用意できます。",
+  },
+  {
+    title: "採用・入社時の福利厚生として",
+    body: "求人票や入社時のご案内で、会社の福利厚生のひとつとして紹介できます。",
+  },
+  {
+    title: "社員が通う手間なく受けられる",
+    body: "平日に整体やクリニックへ通う時間を取らなくても、オフィスの中で受けられます。",
+  },
+];
+
 const PLAN_EXAMPLES = [
   "回転型で、希望者が順番に受ける",
   "じっくり型で、予約制にする",
@@ -246,8 +261,30 @@ export default function BusinessPage() {
           </div>
         </section>
 
+        {/* 3.5 導入のメリット */}
+        <section id="benefit" className="bg-white px-4 py-20 sm:px-6 sm:py-28">
+          <div className="mx-auto max-w-5xl">
+            <FadeIn variant="scale">
+              <SectionLabel>BENEFIT</SectionLabel>
+              <SectionTitle>会社にとっての導入メリット</SectionTitle>
+            </FadeIn>
+            <ul className="mt-12 grid gap-6 md:grid-cols-3">
+              {BENEFITS.map((benefit, i) => (
+                <li key={benefit.title}>
+                  <FadeIn variant="fade" delay={i * 100} className="h-full">
+                    <div className="h-full rounded-2xl border border-neutral-200 p-6 sm:p-8">
+                      <h3 className="text-lg font-extrabold text-neutral-900">{benefit.title}</h3>
+                      <p className="mt-3 text-sm leading-relaxed text-neutral-700">{benefit.body}</p>
+                    </div>
+                  </FadeIn>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+
         {/* 4. 料金 */}
-        <section id="price" className="bg-white px-4 py-20 sm:px-6 sm:py-28">
+        <section id="price" className="bg-neutral-50 px-4 py-20 sm:px-6 sm:py-28">
           <div className="mx-auto max-w-3xl">
             <FadeIn variant="scale">
               <SectionLabel>PRICE</SectionLabel>
@@ -282,7 +319,7 @@ export default function BusinessPage() {
         </section>
 
         {/* 5. 実績 */}
-        <section id="clients" className="bg-neutral-50 px-4 py-20 sm:px-6 sm:py-28">
+        <section id="clients" className="bg-white px-4 py-20 sm:px-6 sm:py-28">
           <div className="mx-auto max-w-3xl text-center">
             <FadeIn variant="scale">
               <SectionLabel>CLIENTS</SectionLabel>
@@ -295,7 +332,7 @@ export default function BusinessPage() {
         </section>
 
         {/* 6. 選ばれる理由 */}
-        <section id="reason" className="bg-white px-4 py-20 sm:px-6 sm:py-28">
+        <section id="reason" className="bg-neutral-50 px-4 py-20 sm:px-6 sm:py-28">
           <div className="mx-auto max-w-5xl">
             <FadeIn variant="scale">
               <SectionLabel>WHY e-CHIRO</SectionLabel>
@@ -305,7 +342,7 @@ export default function BusinessPage() {
               {REASONS.map((reason, i) => (
                 <li key={reason.title}>
                   <FadeIn variant="fade" delay={(i % 2) * 100} className="h-full">
-                  <div className="flex h-full gap-4 rounded-2xl border border-neutral-200 p-6">
+                  <div className="flex h-full gap-4 rounded-2xl border border-neutral-200 bg-white p-6">
                     <span className="font-heading text-2xl font-extrabold text-brand-blue">
                       {String(i + 1).padStart(2, "0")}
                     </span>
@@ -322,7 +359,7 @@ export default function BusinessPage() {
         </section>
 
         {/* 7. 導入の流れ */}
-        <section id="flow" className="bg-neutral-50 px-4 py-20 sm:px-6 sm:py-28">
+        <section id="flow" className="bg-white px-4 py-20 sm:px-6 sm:py-28">
           <div className="mx-auto max-w-3xl">
             <FadeIn variant="scale">
               <SectionLabel>FLOW</SectionLabel>
@@ -332,7 +369,7 @@ export default function BusinessPage() {
               {FLOW.map((step, i) => (
                 <li key={step.title}>
                   <FadeIn variant="fade" delay={i * 80}>
-                  <div className="flex gap-4 rounded-2xl bg-white p-6 shadow-sm">
+                  <div className="flex gap-4 rounded-2xl border border-neutral-200 bg-white p-6">
                     <span className="font-heading text-2xl font-extrabold text-brand-blue">
                       {String(i + 1).padStart(2, "0")}
                     </span>
@@ -349,7 +386,7 @@ export default function BusinessPage() {
         </section>
 
         {/* 8. FAQ */}
-        <section id="faq" className="bg-white px-4 py-20 sm:px-6 sm:py-28">
+        <section id="faq" className="bg-neutral-50 px-4 py-20 sm:px-6 sm:py-28">
           <div className="mx-auto max-w-3xl">
             <FadeIn variant="scale">
               <SectionLabel>FAQ</SectionLabel>
