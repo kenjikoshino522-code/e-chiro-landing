@@ -40,7 +40,7 @@ const PLAN_EXAMPLES = [
   "社内イベント・大会の日だけスポットで呼ぶ",
 ];
 
-const CLIENTS = ["MOSH", "株式会社東東京京", "アニメ制作会社", "eスポーツ関連企業"];
+const CLIENTS = ["MOSH株式会社", "東東京京株式会社", "アニメ制作会社", "eスポーツ関連企業"];
 
 const REASONS = [
   {
