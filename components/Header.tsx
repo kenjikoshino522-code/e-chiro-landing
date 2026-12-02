@@ -11,7 +11,7 @@ const NAV_ITEMS = [
   { href: "/#menu", label: "メニュー・料金" },
   { href: "/#booking", label: "場所・予約方法" },
   { href: "/#about", label: "施術者" },
-  { href: "/#corporate", label: "法人の方" },
+  { href: "/business", label: "法人の方" },
   { href: "/manga", label: "マンガ" },
   { href: "/tshirts", label: "グッズ" },
 ];
