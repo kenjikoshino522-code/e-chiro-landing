@@ -40,8 +40,6 @@ const PLAN_EXAMPLES = [
   "社内イベント・大会の日だけスポットで呼ぶ",
 ];
 
-const CLIENTS = ["MOSH株式会社", "東東京京株式会社", "アニメ制作会社", "eスポーツ関連企業"];
-
 const REASONS = [
   {
     title: "米国D.C.のDr.KENが担当",
@@ -291,17 +289,7 @@ export default function BusinessPage() {
               <SectionTitle>継続してご利用いただいている企業</SectionTitle>
             </FadeIn>
             <FadeIn variant="fade" delay={150}>
-              <p className="mt-8 text-base leading-relaxed text-neutral-700">複数の企業様と継続契約中です。</p>
-              <ul className="mt-8 grid gap-3 sm:grid-cols-2">
-                {CLIENTS.map((client) => (
-                  <li
-                    key={client}
-                    className="rounded-xl bg-white px-6 py-5 text-base font-bold text-neutral-900 shadow-sm"
-                  >
-                    {client}
-                  </li>
-                ))}
-              </ul>
+              <p className="mt-8 text-lg font-bold leading-relaxed text-neutral-900">複数の企業と継続契約中です。</p>
             </FadeIn>
           </div>
         </section>
