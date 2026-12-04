@@ -16,6 +16,7 @@ type BusinessInquiryPayload = {
   phone?: string;
   employeeCount: string;
   officeFrequency: string;
+  referrer?: string;
   message?: string;
 };
 
@@ -34,6 +35,7 @@ function isValidPayload(body: unknown): body is BusinessInquiryPayload {
   if (b.phone !== undefined && (typeof b.phone !== "string" || b.phone.length > 50)) return false;
   if (!nonEmpty(b.employeeCount) || !(BUSINESS_EMPLOYEE_COUNTS as readonly string[]).includes(b.employeeCount)) return false;
   if (!nonEmpty(b.officeFrequency) || !(BUSINESS_OFFICE_FREQUENCIES as readonly string[]).includes(b.officeFrequency)) return false;
+  if (b.referrer !== undefined && (typeof b.referrer !== "string" || b.referrer.length > 100)) return false;
   if (b.message !== undefined && (typeof b.message !== "string" || b.message.length > 4000)) return false;
   return true;
 }
@@ -48,6 +50,7 @@ function buildNotificationLines(p: BusinessInquiryPayload) {
     p.phone ? `電話番号: ${p.phone}` : null,
     `従業員数: ${p.employeeCount}`,
     `出社頻度: ${p.officeFrequency}`,
+    p.referrer?.trim() ? `ご紹介者名: ${p.referrer.trim()}` : null,
     p.message ? `詳細: ${p.message}` : null,
   ].filter(Boolean) as string[];
 }

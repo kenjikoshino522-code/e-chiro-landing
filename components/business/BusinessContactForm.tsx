@@ -2,6 +2,7 @@
 
 import { useState, type FormEvent } from "react";
 import FadeIn from "@/components/FadeIn";
+import AfterInquirySteps from "@/components/business/AfterInquirySteps";
 import {
   BUSINESS_EMPLOYEE_COUNTS,
   BUSINESS_INQUIRY_TYPES,
@@ -27,6 +28,7 @@ export default function BusinessContactForm() {
   const [phone, setPhone] = useState("");
   const [employeeCount, setEmployeeCount] = useState("");
   const [officeFrequency, setOfficeFrequency] = useState("");
+  const [referrer, setReferrer] = useState("");
   const [message, setMessage] = useState("");
 
   async function handleSubmit(event: FormEvent<HTMLFormElement>) {
@@ -46,6 +48,7 @@ export default function BusinessContactForm() {
           phone,
           employeeCount,
           officeFrequency,
+          referrer,
           message,
         }),
       });
@@ -180,6 +183,16 @@ export default function BusinessContactForm() {
             </div>
 
             <div>
+              <label htmlFor="referrer" className="block text-sm font-bold">
+                ご紹介者名（任意）
+              </label>
+              <p className="mt-1 text-xs leading-relaxed text-neutral-500">
+                e-CHIROをご紹介くださった方がいれば、お名前をご記入ください。
+              </p>
+              <input id="referrer" type="text" maxLength={100} value={referrer} onChange={(e) => setReferrer(e.target.value)} className={INPUT_CLASS} />
+            </div>
+
+            <div>
               <label htmlFor="message" className="block text-sm font-bold">
                 ご相談内容の詳細（任意）
               </label>
@@ -199,8 +212,14 @@ export default function BusinessContactForm() {
             >
               {status === "submitting" ? "送信中…" : "無料で相談する"}
             </button>
+
+            <AfterInquirySteps />
           </form>
         )}
+
+        <p className="mt-10 text-sm leading-relaxed text-white/90">
+          P.S. 初回1回のトライアルは無料です。当日、その場で契約をお願いすることはありません。続けるかどうかは、社員の皆さんの反応を見てからご判断ください。
+        </p>
       </div>
     </section>
   );

@@ -4,6 +4,7 @@ import Footer from "@/components/Footer";
 import CtaButton from "@/components/CtaButton";
 import FadeIn from "@/components/FadeIn";
 import BusinessContactForm from "@/components/business/BusinessContactForm";
+import AfterInquirySteps from "@/components/business/AfterInquirySteps";
 import { SITE_URL } from "@/lib/constants";
 
 const TITLE = "法人向け出張カイロプラクティック｜e-CHIRO";
@@ -24,7 +25,7 @@ export const metadata: Metadata = {
   },
 };
 
-const BADGES = ["初回1回無料トライアル", "ベッド持参・会議室の一角でOK", "複数企業と継続契約中"];
+const BADGES = ["ベッド持参・会議室の一角でOK", "複数企業と継続契約中"];
 
 const CHECKLIST = [
   "夕方になると首や肩が重いという声がある",
@@ -150,6 +151,9 @@ export default function BusinessPage() {
                 <br />
                 首・肩・腰に。
               </h1>
+              <p className="mt-6 inline-block rounded-full bg-brand-yellow px-6 py-2 font-heading text-lg font-extrabold text-brand-blue sm:text-xl">
+                初回1回無料でお試しいただけます
+              </p>
             </FadeIn>
             <FadeIn variant="fade" delay={150}>
               <p className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-white/90 sm:text-lg">
@@ -175,6 +179,7 @@ export default function BusinessPage() {
                   無料で相談する
                 </CtaButton>
               </div>
+              <AfterInquirySteps light className="mx-auto mt-6 max-w-2xl" />
             </FadeIn>
           </div>
         </section>
