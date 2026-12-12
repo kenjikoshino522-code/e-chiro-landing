@@ -5,6 +5,7 @@ import CtaButton from "@/components/CtaButton";
 import FadeIn from "@/components/FadeIn";
 import BusinessContactForm from "@/components/business/BusinessContactForm";
 import AfterInquirySteps from "@/components/business/AfterInquirySteps";
+import SectionNav from "@/components/business/SectionNav";
 import { SITE_URL } from "@/lib/constants";
 
 const TITLE = "法人向け出張カイロプラクティック｜e-CHIRO";
@@ -142,7 +143,7 @@ export default function BusinessPage() {
       <Header />
       <main>
         {/* 1. ファーストビュー */}
-        <section id="top" className="bg-brand-blue px-4 pb-20 pt-32 text-white sm:px-6 sm:pb-28 sm:pt-40">
+        <section id="top" className="scroll-mt-24 bg-brand-blue px-4 pb-20 pt-32 text-white sm:px-6 sm:pb-28 sm:pt-40">
           <div className="mx-auto max-w-4xl text-center">
             <FadeIn variant="scale">
               <SectionLabel light>FOR TEAMS &amp; COMPANIES</SectionLabel>
@@ -185,7 +186,7 @@ export default function BusinessPage() {
         </section>
 
         {/* 2. 課題提起 */}
-        <section className="bg-white px-4 py-20 sm:px-6 sm:py-28">
+        <section id="issue" className="scroll-mt-24 bg-white px-4 py-20 sm:px-6 sm:py-28">
           <div className="mx-auto max-w-3xl">
             <FadeIn variant="scale">
               <SectionLabel>ISSUE</SectionLabel>
@@ -217,7 +218,7 @@ export default function BusinessPage() {
         </section>
 
         {/* 3. サービス内容 */}
-        <section id="service" className="bg-neutral-50 px-4 py-20 sm:px-6 sm:py-28">
+        <section id="service" className="scroll-mt-24 bg-neutral-50 px-4 py-20 sm:px-6 sm:py-28">
           <div className="mx-auto max-w-5xl">
             <FadeIn variant="scale">
               <SectionLabel>SERVICE</SectionLabel>
@@ -267,7 +268,7 @@ export default function BusinessPage() {
         </section>
 
         {/* 3.5 導入のメリット */}
-        <section id="benefit" className="bg-white px-4 py-20 sm:px-6 sm:py-28">
+        <section id="benefit" className="scroll-mt-24 bg-white px-4 py-20 sm:px-6 sm:py-28">
           <div className="mx-auto max-w-5xl">
             <FadeIn variant="scale">
               <SectionLabel>BENEFIT</SectionLabel>
@@ -289,7 +290,7 @@ export default function BusinessPage() {
         </section>
 
         {/* 4. 料金 */}
-        <section id="price" className="bg-neutral-50 px-4 py-20 sm:px-6 sm:py-28">
+        <section id="price" className="scroll-mt-24 bg-neutral-50 px-4 py-20 sm:px-6 sm:py-28">
           <div className="mx-auto max-w-3xl">
             <FadeIn variant="scale">
               <SectionLabel>PRICE</SectionLabel>
@@ -324,7 +325,7 @@ export default function BusinessPage() {
         </section>
 
         {/* 5. 実績 */}
-        <section id="clients" className="bg-white px-4 py-20 sm:px-6 sm:py-28">
+        <section id="clients" className="scroll-mt-24 bg-white px-4 py-20 sm:px-6 sm:py-28">
           <div className="mx-auto max-w-3xl text-center">
             <FadeIn variant="scale">
               <SectionLabel>CLIENTS</SectionLabel>
@@ -337,7 +338,7 @@ export default function BusinessPage() {
         </section>
 
         {/* 6. 選ばれる理由 */}
-        <section id="reason" className="bg-neutral-50 px-4 py-20 sm:px-6 sm:py-28">
+        <section id="reason" className="scroll-mt-24 bg-neutral-50 px-4 py-20 sm:px-6 sm:py-28">
           <div className="mx-auto max-w-5xl">
             <FadeIn variant="scale">
               <SectionLabel>WHY e-CHIRO</SectionLabel>
@@ -364,7 +365,7 @@ export default function BusinessPage() {
         </section>
 
         {/* 7. 導入の流れ */}
-        <section id="flow" className="bg-white px-4 py-20 sm:px-6 sm:py-28">
+        <section id="flow" className="scroll-mt-24 bg-white px-4 py-20 sm:px-6 sm:py-28">
           <div className="mx-auto max-w-3xl">
             <FadeIn variant="scale">
               <SectionLabel>FLOW</SectionLabel>
@@ -391,7 +392,7 @@ export default function BusinessPage() {
         </section>
 
         {/* 8. FAQ */}
-        <section id="faq" className="bg-neutral-50 px-4 py-20 sm:px-6 sm:py-28">
+        <section id="faq" className="scroll-mt-24 bg-neutral-50 px-4 py-20 sm:px-6 sm:py-28">
           <div className="mx-auto max-w-3xl">
             <FadeIn variant="scale">
               <SectionLabel>FAQ</SectionLabel>
@@ -416,6 +417,7 @@ export default function BusinessPage() {
         {/* 9. CTA・問い合わせフォーム */}
         <BusinessContactForm />
       </main>
+      <SectionNav />
       <Footer />
     </>
   );

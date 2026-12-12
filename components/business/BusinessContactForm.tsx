@@ -68,7 +68,7 @@ export default function BusinessContactForm() {
   }
 
   return (
-    <section id="contact" className="bg-brand-blue px-4 py-20 text-white sm:px-6 sm:py-28">
+    <section id="contact" className="scroll-mt-24 bg-brand-blue px-4 py-20 text-white sm:px-6 sm:py-28">
       <div className="mx-auto max-w-xl">
         <div className="text-center">
           <FadeIn variant="scale">
