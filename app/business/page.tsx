@@ -324,19 +324,6 @@ export default function BusinessPage() {
           </div>
         </section>
 
-        {/* 5. 実績 */}
-        <section id="clients" className="scroll-mt-24 bg-white px-4 py-20 sm:px-6 sm:py-28">
-          <div className="mx-auto max-w-3xl text-center">
-            <FadeIn variant="scale">
-              <SectionLabel>CLIENTS</SectionLabel>
-              <SectionTitle>継続してご利用いただいている企業</SectionTitle>
-            </FadeIn>
-            <FadeIn variant="fade" delay={150}>
-              <p className="mt-8 text-lg font-bold leading-relaxed text-neutral-900">複数の企業と継続契約中です。</p>
-            </FadeIn>
-          </div>
-        </section>
-
         {/* 6. 選ばれる理由 */}
         <section id="reason" className="scroll-mt-24 bg-neutral-50 px-4 py-20 sm:px-6 sm:py-28">
           <div className="mx-auto max-w-5xl">

@@ -8,7 +8,6 @@ const SECTIONS = [
   { href: "#service", label: "サービス内容" },
   { href: "#benefit", label: "導入メリット" },
   { href: "#price", label: "料金" },
-  { href: "#clients", label: "導入実績" },
   { href: "#reason", label: "選ばれる理由" },
   { href: "#flow", label: "導入の流れ" },
   { href: "#faq", label: "よくある質問" },
