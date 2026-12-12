@@ -1,7 +1,7 @@
 import Link from "next/link";
 import CtaButton from "@/components/CtaButton";
 import FadeIn from "@/components/FadeIn";
-import { CONTACT_EMAIL, NOTE_URL } from "@/lib/constants";
+import { NOTE_URL } from "@/lib/constants";
 
 export default function CorporatePlan() {
   return (
@@ -22,7 +22,7 @@ export default function CorporatePlan() {
 
         <FadeIn variant="fade" delay={150}>
           <p className="mx-auto mt-8 max-w-2xl text-left text-base leading-relaxed text-white/90">
-            複数のゲーミングチーム・企業様と継続契約中。
+            複数の企業様と継続契約中。
             チームの規模・頻度・ご要望に合わせてプランをカスタマイズするため、料金・内容はお気軽にご相談ください。
           </p>
           <ul className="mx-auto mt-6 max-w-2xl space-y-2 text-left text-sm leading-relaxed text-white/90">
@@ -43,7 +43,7 @@ export default function CorporatePlan() {
 
         <div className="mt-10 flex justify-center">
           <CtaButton
-            href={`mailto:${CONTACT_EMAIL}`}
+            href="/business"
             variant="yellow"
             external={false}
             className="rounded-full px-8 py-4 text-base font-extrabold shadow-lg"
