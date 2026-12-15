@@ -102,7 +102,7 @@ const FAQ = [
   },
   {
     q: "料金はいくらですか？",
-    a: "人数・頻度・時間に合わせてお見積りします。初回1回は無料でお試しいただけます。",
+    a: "人数・時間帯・出張場所・頻度に合わせてお見積りします。初回1回は無料でお試しいただけます。",
   },
   { q: "請求書払いはできますか？", a: "はい、請求書でのお支払いに対応しています。" },
   { q: "どこまで来てもらえますか？", a: "オフィスの場所を伺ったうえで、ヒアリングでご相談します。" },
@@ -299,7 +299,7 @@ export default function BusinessPage() {
             </FadeIn>
             <FadeIn variant="fade" delay={150}>
               <p className="mt-8 text-center text-base leading-relaxed text-neutral-700">
-                人数・頻度・時間に合わせてプランを組むため、料金はお見積りとなります。まずはお気軽にご相談ください。
+                人数・時間帯・出張場所・頻度に合わせてプランを組むため、料金はお見積りとなります。まずはお気軽にご相談ください。
               </p>
               <div className="mt-8 rounded-2xl border-2 border-brand-blue bg-brand-blue/5 p-6 text-center sm:p-8">
                 <p className="text-2xl font-extrabold text-brand-blue sm:text-3xl">初回1回無料トライアル</p>
