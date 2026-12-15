@@ -31,6 +31,7 @@ export default function Home() {
         <ChiroVsSeitai />
         <DrKenIntro />
         <TrustedBy />
+        <CorporatePlan />
         <ServiceMenu />
         <ReservationFlow />
         <BookingCta />
@@ -40,7 +41,6 @@ export default function Home() {
         <About />
         <WhyUs />
         <Voice />
-        <CorporatePlan />
         <LogoConcept />
         <PageLinkBanner
           eyebrow="COMIC"

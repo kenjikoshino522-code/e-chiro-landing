@@ -220,6 +220,21 @@ export default function Hero() {
               メニュー・料金を見る ↓
             </CtaButton>
           </div>
+
+          <p
+            className={`mt-6 text-sm transition-all duration-[900ms] ease-premium ${
+              visible ? "translate-y-0 opacity-100" : "translate-y-3 opacity-0"
+            }`}
+            style={{ transitionDelay: "1250ms" }}
+          >
+            <Link
+              href="/business"
+              className="inline-flex min-h-11 items-center gap-2 text-white/80 underline decoration-white/40 underline-offset-4 transition hover:text-brand-yellow hover:decoration-brand-yellow"
+            >
+              <span className="rounded-full border border-white/40 px-2 py-0.5 text-xs font-bold no-underline">法人の方へ</span>
+              長時間座って働く社員のための出張カイロ →
+            </Link>
+          </p>
         </div>
 
         <div ref={portraitParallaxRef} className="flex justify-center lg:justify-end">
